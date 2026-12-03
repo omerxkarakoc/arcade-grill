@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Arcade Grill</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="canvas-wrap"></div>
+<div id="hud-top">
+  <div class="panel">
+    <div id="money-box"><span class="badge">$</span><span id="money-val">80</span></div>
+    <div id="stack-info">
+      <span>🍔 Sırt: <strong id="burger-count">0</strong>/<span id="burger-cap">6</span></span>
+      <span>💵 Para: <strong id="cash-stack-count">0</strong>/<span id="cash-cap">12</span></span>
+    </div>
+  </div>
+  <button id="btn-customize">🎨 Karakter</button>
+</div>
+<div id="hint">WASD / sürükle • Izgaradan burger al → masaya ver → parayı topla → kasaya bırak → masayı temizle</div>
+<div id="hud-bottom">
+  <button class="upg-btn" id="upg-cap"><strong>Sırt Kapasitesi</strong><small id="upg-cap-cost"></small></button>
+  <button class="upg-btn" id="upg-speed"><strong>Hız +</strong><small id="upg-speed-cost"></small></button>
+  <button class="upg-btn" id="upg-grill"><strong>Izgara Hızı</strong><small id="upg-grill-cost"></small></button>
+</div>
+<div id="joy-base"></div><div id="joy-knob"></div>
+<div id="modal-backdrop">
+  <div id="custom-modal">
+    <h3>Karakterini Tasarla</h3>
+    <div class="opt-row"><label>Ten</label><div class="swatches" id="skin-swatches"></div></div>
+    <div class="opt-row"><label>Saç</label><div class="swatches" id="hair-swatches"></div></div>
+    <div class="opt-row"><label>Tişört</label><div class="swatches" id="shirt-swatches"></div></div>
+    <div class="opt-row"><label>Pantolon</label><div class="swatches" id="pants-swatches"></div></div>
+    <div class="opt-row"><label>Aksesuar</label><div style="display:flex;gap:8px">
+      <button class="toggle-chip active" id="toggle-hat">👨‍🍳 Şapka</button>
+      <button class="toggle-chip active" id="toggle-apron">🦺 Önlük</button></div></div>
+    <button id="btn-close-modal">Tamam</button>
+  </div>
+</div>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.169.0/build/three.module.js"}}</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
